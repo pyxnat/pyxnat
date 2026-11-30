@@ -49,8 +49,8 @@ setuptools.setup(name='pyxnat',
 
                  platforms='any',
                  scripts=['bin/sessionmirror.py'],
-                 install_requires=['lxml>=4.3',
-                                   'requests>=2.20'],
+                 install_requires=['lxml>=6.1.3',
+                                   'requests>=2.32.5'],
                  package_data={'pyxnat': ['README.rst'], },
 
                  )
