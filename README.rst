@@ -30,8 +30,8 @@ using ``pip`` with the following command::
 Dependencies
 ============
 
-- `requests <https://requests.readthedocs.io/>`_ v2.20 or higher
-- `python-lxml <https://lxml.de/>`_ v4.3.2 or higher recommended, earlier versions may work.
+- `requests <https://requests.readthedocs.io/>`_ v2.32.5 or higher
+- `python-lxml <https://lxml.de/>`_ v6.1.3 or higher
 
 For development purposes:
 
