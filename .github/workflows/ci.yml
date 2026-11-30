@@ -16,7 +16,7 @@ jobs:
     strategy:
       matrix:
         os: ['ubuntu-24.04']
-        python-version: ['3.9', '3.10']
+        python-version: ['3.10', '3.11']
 
     steps:
       - name: 'Set up Python ${{ matrix.python-version }}'
@@ -39,7 +39,7 @@ jobs:
         run: docker compose --env-file default.env up -d
         working-directory: xnat-docker-compose
       - run: sleep 120
-        if: ${{ matrix.python-version == '3.9' }}
+        if: ${{ matrix.python-version == '3.10' }}
       - name: Check xnat-docker-compose
         run: docker compose logs --tail=20 xnat-web
         working-directory: xnat-docker-compose

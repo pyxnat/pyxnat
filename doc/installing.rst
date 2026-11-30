@@ -5,7 +5,8 @@ Installation
 Python version support
 ----------------------
 
-Officially Python 3.9 and 3.10.
+Officially Python 3.10 and 3.11. If you still use Python 3.9,
+use pyxnat 1.6.5 or upgrade Python to install a newer pyxnat release.
 
 
 Installing from PyPI
@@ -22,8 +23,8 @@ Prerequisites
 -------------
 
 - *python* v3.9+
-- `requests <https://2.python-requests.org/en/master/>`_ v2.20
-- `python-lxml <https://lxml.de/>`_ v4.3.2+ recommended, earlier versions may work.
+- `requests <https://requests.readthedocs.io/>`_ v2.32.5 or higher
+- `python-lxml <https://lxml.de/>`_ v6.1.3 or higher
 
 For development purposes:
 
